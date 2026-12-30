@@ -1,0 +1,11 @@
+.homes { --btn: #9f3522; --btnk: #fff; --fbd: #4a130c66; background: #fff; color: #4a130c; color-scheme: light; font-family: Karla, sans-serif; font-size: 17px;
+  h1, h2, h3, .brand { font-family: Gloock, serif; font-weight: 400; } h2 { font-size: clamp(32px, 4vw, 48px); margin-bottom: 20px; }
+  .nav, .top { background: #f3b7a4; } .nav { --menu: #f3b7a4; }
+  .top { h1 { padding: 18px max(20px, (100% - 1200px) / 2) 0; font-size: clamp(38px, 5.6vw, 74px); max-width: none; line-height: 1.02; } h1::after { content: ""; } .pic { height: clamp(280px, 40vw, 520px); } }
+  .search { background: #4a130c; color: #fff; --fbg: #5f1f16; --fbd: #fff7; --btn: #f3b7a4; --btnk: #4a130c; --accent: #f3b7a4; padding-block: 24px; display: grid; grid-template-columns: auto 1fr 1fr 1.6fr; gap: 16px 24px; align-items: end; .range { margin: 0; } @media (max-width: 1000px) { grid-template-columns: 1fr 1fr; .pick, .range { grid-column: 1/-1; } } }
+  .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 34px 26px; li { border-bottom: 6px solid #f3b7a4; padding-bottom: 14px; } .on { border-color: #9f3522; } svg { width: 100%; aspect-ratio: 320/210; } b { font-size: 26px; display: block; margin-top: 12px; } h3 { font-size: 21px; margin: 2px 0 6px; } button { min-height: 44px; margin-right: 18px; text-decoration: underline; text-underline-offset: 4px; font-weight: 700; color: #9f3522; } }
+  .emi { background: #ffe2d6; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 32px 72px; align-items: center; } .pay { b { font: 72px/1 Gloock, serif; font-size: clamp(50px, 7vw, 84px); font-weight: 400; } .bar { height: 26px; background: #e08a6d; margin: 22px 0 8px; span { display: block; height: 100%; background: #4a130c; } } .key { display: flex; justify-content: space-between; font-weight: 700; } small { font-size: 14px; } }
+  .buy { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 36px; h3 { font-size: 26px; margin-bottom: 6px; color: #9f3522; } }
+  .visit { background: #f3b7a4; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 32px 72px; .faq { margin-top: 24px; } }
+  .foot { background: #4a130c; color: #fff; }
+}

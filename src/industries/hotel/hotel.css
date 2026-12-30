@@ -1,0 +1,19 @@
+.hotel { --btn: #a8324f; --btnk: #fff; --fbd: #2b123055; --menu: #2b1230; --menuk: #ffe3d1; background: #fff; color: #2b1230; color-scheme: light; font-family: Karla, sans-serif; font-size: 17px;
+  h1, h2, h3, .brand { font-family: Marcellus, serif; font-weight: 400; }
+  h2 { font-size: clamp(32px, 4.4vw, 50px); margin-bottom: 12px; }
+  .top { position: relative; min-height: min(760px, 88vh); display: flex; flex-direction: column; color: #fff; }
+  .pic { position: absolute; inset: 0; }
+  .pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#2b1230b8, #2b123000 60%); }
+  h1 { position: relative; font-size: clamp(42px, 6.6vw, 84px); max-width: 12ch; padding: 24px max(20px, (100vw - 1200px) / 2) 40px; box-sizing: content-box; }
+  .dates { position: relative; margin: auto max(20px, (100% - 1200px) / 2) 32px; display: grid; grid-template-columns: 1.3fr 1.3fr .8fr auto; background: #fff; color: #2b1230;
+    label { padding: 12px 18px; border-right: 1px solid #2b123033; font-size: 15px; } input, select { display: block; width: 100%; min-height: 36px; font-size: 18px; font-weight: 700; } .btn { padding-inline: 34px; }
+    @media (max-width: 720px) { grid-template-columns: 1fr 1fr; label:nth-child(2) { border: 0; } label { border-bottom: 1px solid #2b123033; padding: 10px 14px; } input, select { font-size: 16px; } .btn { padding-inline: 12px; } } }
+  .rooms { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px 32px;
+    svg { width: 100%; aspect-ratio: 400/250; } h3 { font-size: 28px; margin: 16px 0 6px; } .rate { margin: 10px 0 14px; b { font-size: 22px; margin-right: 10px; } }
+    .small { opacity: .55; } .btn { background: none; color: #a8324f; box-shadow: inset 0 0 0 1.500px #a8324f; } [aria-pressed=true] { background: #a8324f; color: #fff; } }
+  .book { background: #ffd9c2; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px 72px; }
+  .bill dl { margin: 10px 0 18px; div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #2b123040; } .sum { font-size: 26px; font-family: Marcellus, serif; border: 0; } }
+  .resort { background: #2b1230; color: #ffe3d1; dl { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px 48px; } dt { font: 25px Marcellus, serif; margin-bottom: 4px; } }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px 72px; }
+  .foot { background: #a8324f; color: #fff; }
+}
